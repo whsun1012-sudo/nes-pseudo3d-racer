@@ -1,2 +1,1 @@
-# nes-pseudo3d-racer
-A smooth pseudo-3D NES racing game homebrew with chiptune soundtrack and automated ROM builds.
+This NES pseudo-3D racing project requires a complete implementation. Use GitHub Actions to build it.
